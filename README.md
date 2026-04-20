@@ -3,9 +3,9 @@ Algorithms and Data Structures
 
 ## Table of Contents
 
-- [Graphs](#graphs)
-  - [Algorithms](#algorithms)
-    - [DFS](graphs/algorithms/DFS)
-    - [Khan's Algorithm](graphs/algorithms/khans/khans.py)
-  - [Practice](graphs/practice)
+- [Graphs](graphs/)
+  - [Algorithms](graphs/algorithms/)
+    - [DFS](graphs/algorithms/DFS/)
+    - [Khan's Algorithm](graphs/algorithms/khans/)
+  - [Practice](graphs/practice/)
 
